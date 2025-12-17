@@ -126,16 +126,6 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="main.cpp" />
-    <ClCompile Include="src\burbuja.cpp" />
-    <ClCompile Include="src\insercion.cpp" />
-    <ClCompile Include="src\mergesort.cpp" />
-    <ClCompile Include="src\ordenar.cpp" />
-    <ClCompile Include="src\quicksort.cpp" />
-    <ClCompile Include="src\seleccion.cpp" />
-  </ItemGroup>
-  <ItemGroup>
-    <ClInclude Include="include\ordenamiento.hpp" />
-    <ClInclude Include="src\ordenar.hpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
