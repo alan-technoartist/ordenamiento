@@ -126,6 +126,11 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="main.cpp" />
+    <ClCompile Include="source\burbuja.cpp" />
+    <ClCompile Include="source\ordenamiento.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="include\ordenamiento.hpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

@@ -6,7 +6,7 @@ int main() {
 
 	imprimirVector(datosPrueba);
 
-	ordenarDatos(datosPrueba, AlgoritmoOrdenamiento::BURBUJA);
+	ordenarDatos(datosPrueba, AlgoritmoOrdenamiento::BURBUJA, true);
 
 	std::cout << "=====================================" << std::endl;
 
