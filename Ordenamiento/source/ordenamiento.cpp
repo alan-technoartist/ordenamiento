@@ -5,12 +5,12 @@ template <Ordenable T>
 void ordenarDatos(std::vector<T>& datos, AlgoritmoOrdenamiento algoritmo,
 											bool ascendente) {
 	switch (algoritmo) {
-	case: AlgoritmoOrdenamiento::BURBUJA :
+	case AlgoritmoOrdenamiento::BURBUJA :
 		ordenarBurbuja(datos, ascendente);
 		break;
 
 	default:
-		std::cerr << "Algoritmo no valido" << std::end;
+		std::cerr << "Algoritmo no valido" << std::endl;
 	}
 }
 
@@ -20,3 +20,10 @@ void imprimirVector(const std::vector<T>& datos) {
 		std::cout << dato << " " << std::endl;
 	}
 }
+
+// instanciación explícita de plantillas
+
+void imprimirVector(const std::vector<char>& datos);
+
+void ordenarDatos(std::vector<char>& datos, AlgoritmoOrdenamiento algoritmo,
+	bool ascendente);
