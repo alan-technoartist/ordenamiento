@@ -2,6 +2,9 @@
 #include "../include/ordenamiento.hpp"
 
 template <Ordenable T>
+void ordenarBurbuja(std::vector<T>& datos, bool ascendente);
+
+template <Ordenable T>
 void ordenarDatos(std::vector<T>& datos, AlgoritmoOrdenamiento algoritmo,
 											bool ascendente) {
 	switch (algoritmo) {
@@ -16,14 +19,16 @@ void ordenarDatos(std::vector<T>& datos, AlgoritmoOrdenamiento algoritmo,
 
 template <Ordenable T>
 void imprimirVector(const std::vector<T>& datos) {
-	for (auto dato : datos) {
-		std::cout << dato << " " << std::endl;
+	std::cout << "Vector: ";
+	for (T dato : datos) {
+		std::cout << dato << " ";
 	}
+	std::cout << std::endl;
 }
 
 // instanciación explícita de plantillas
 
-void imprimirVector(const std::vector<char>& datos);
+template void imprimirVector(const std::vector<char>& datos);
 
-void ordenarDatos(std::vector<char>& datos, AlgoritmoOrdenamiento algoritmo,
+template void ordenarDatos(std::vector<char>& datos, AlgoritmoOrdenamiento algoritmo,
 	bool ascendente);

@@ -12,10 +12,10 @@ concept Numerico = std::integral<T> || std::floating_point<T>;
 
 template <typename T>
 concept Ordenable = requires(T a, T b) {
-	{ a >  b  } -> std::same_as<bool>;
-	{ a >= b  } -> std::same_as<bool>;
-	{ a <  b  } -> std::same_as<bool>;
-	{ a <= b  } -> std::same_as<bool>;
+	{ a >  b } -> std::same_as<bool>;
+	{ a >= b } -> std::same_as<bool>;
+	{ a <  b } -> std::same_as<bool>;
+	{ a <= b } -> std::same_as<bool>;
 };
 
 template <Ordenable T>
