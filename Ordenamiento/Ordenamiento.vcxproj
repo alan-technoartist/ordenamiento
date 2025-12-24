@@ -127,6 +127,7 @@
   <ItemGroup>
     <ClCompile Include="main.cpp" />
     <ClCompile Include="source\burbuja.cpp" />
+    <ClCompile Include="source\insercion.cpp" />
     <ClCompile Include="source\ordenamiento.cpp" />
     <ClCompile Include="source\seleccion.cpp" />
   </ItemGroup>

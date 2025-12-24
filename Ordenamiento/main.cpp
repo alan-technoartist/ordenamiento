@@ -20,14 +20,15 @@ int main() {
 
     llenarVector(datosPrueba, 10);
 
-	//imprimirVector(datosPrueba);
+	imprimirVector(datosPrueba);
 
 	//ordenarDatos(datosPrueba, AlgoritmoOrdenamiento::BURBUJA, false);
-    ordenarDatos(datosPrueba, AlgoritmoOrdenamiento::SELECCION, false);
+    //ordenarDatos(datosPrueba, AlgoritmoOrdenamiento::SELECCION, false);
+    ordenarDatos(datosPrueba, AlgoritmoOrdenamiento::INSERCION, false);
 
 	std::cout << "=====================================" << std::endl;
 
-	//imprimirVector(datosPrueba);
+	imprimirVector(datosPrueba);
 
 }
 

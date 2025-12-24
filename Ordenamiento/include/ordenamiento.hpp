@@ -3,8 +3,8 @@
 
 enum class AlgoritmoOrdenamiento {
 	BURBUJA,
-	SELECCION
-	// ...
+	SELECCION,
+	INSERCION
 };
 
 template <typename T>

@@ -8,6 +8,9 @@ template <Ordenable T>
 void ordenarSeleccion(std::vector<T>& datos, bool ascendente);
 
 template <Ordenable T>
+void ordenarInsercion(std::vector<T>& datos, bool ascendente);
+
+template <Ordenable T>
 void ordenarDatos(std::vector<T>& datos, AlgoritmoOrdenamiento algoritmo,
 											bool ascendente) {
 	switch (algoritmo) {
@@ -17,7 +20,9 @@ void ordenarDatos(std::vector<T>& datos, AlgoritmoOrdenamiento algoritmo,
 	case AlgoritmoOrdenamiento::SELECCION:
 		ordenarSeleccion(datos, ascendente);
 		break;
-
+	case AlgoritmoOrdenamiento::INSERCION:
+		ordenarInsercion(datos, ascendente);
+		break;
 	default:
 		std::cerr << "Algoritmo no valido" << std::endl;
 	}

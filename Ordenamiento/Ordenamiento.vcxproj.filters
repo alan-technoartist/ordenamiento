@@ -27,6 +27,12 @@
     <ClCompile Include="source\ordenamiento.cpp">
       <Filter>Source Files\src</Filter>
     </ClCompile>
+    <ClCompile Include="source\seleccion.cpp">
+      <Filter>Source Files\src</Filter>
+    </ClCompile>
+    <ClCompile Include="source\insercion.cpp">
+      <Filter>Source Files\src</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="include\ordenamiento.hpp">
