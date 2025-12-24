@@ -5,11 +5,17 @@ template <Ordenable T>
 void ordenarBurbuja(std::vector<T>& datos, bool ascendente);
 
 template <Ordenable T>
+void ordenarSeleccion(std::vector<T>& datos, bool ascendente);
+
+template <Ordenable T>
 void ordenarDatos(std::vector<T>& datos, AlgoritmoOrdenamiento algoritmo,
 											bool ascendente) {
 	switch (algoritmo) {
 	case AlgoritmoOrdenamiento::BURBUJA :
 		ordenarBurbuja(datos, ascendente);
+		break;
+	case AlgoritmoOrdenamiento::SELECCION:
+		ordenarSeleccion(datos, ascendente);
 		break;
 
 	default:

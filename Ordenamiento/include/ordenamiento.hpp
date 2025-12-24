@@ -2,8 +2,8 @@
 #include <concepts>
 
 enum class AlgoritmoOrdenamiento {
-	BURBUJA
-	// SELCCION
+	BURBUJA,
+	SELECCION
 	// ...
 };
 
