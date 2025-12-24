@@ -3,9 +3,9 @@
 #include <chrono>
 #include "include/ordenamiento.hpp"
 
-void llenarVector(std::vector<char>& vec, int tamano) {
+void llenarVector(std::vector<int>& vec, int tamano) {
     // 1. Obtain a seed for the random number engine
-    unsigned seed = std::chrono::system_clock::now().time_since_epoch().count();
+    auto seed = std::random_device();
 
     // 2. Standard mersenne_twister_engine seeded with time
     std::mt19937 generator(seed);
@@ -15,12 +15,12 @@ void llenarVector(std::vector<char>& vec, int tamano) {
 
     for (int i = 0; i < tamano; i++) {
         // 4. Generate a random number
-        vec.push_back(static_cast<char>(distribution(generator)));
+        vec.push_back(distribution(generator));
     }
 }
 
 int main() {
-	std::vector<char> datosPrueba;
+	std::vector<int> datosPrueba;
 
     llenarVector(datosPrueba, 10);
 

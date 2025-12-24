@@ -34,7 +34,7 @@ void imprimirVector(const std::vector<T>& datos) {
 
 // instanciación explícita de plantillas
 
-template void imprimirVector(const std::vector<char>& datos);
+template void imprimirVector(const std::vector<int>& datos);
 
-template void ordenarDatos(std::vector<char>& datos, AlgoritmoOrdenamiento algoritmo,
+template void ordenarDatos(std::vector<int>& datos, AlgoritmoOrdenamiento algoritmo,
 	bool ascendente);

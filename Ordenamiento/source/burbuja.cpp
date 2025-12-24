@@ -24,4 +24,4 @@ void ordenarBurbuja(std::vector<T>& datos, bool ascendente) {
 
 }
 
-template void ordenarBurbuja(std::vector<char>& datos, bool ascendente);
+template void ordenarBurbuja(std::vector<int>& datos, bool ascendente);

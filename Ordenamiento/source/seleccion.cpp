@@ -23,4 +23,4 @@ void ordenarSeleccion(std::vector<T>& datos, bool ascendente) {
 }
 
 // instanciacion explicita
-template void ordenarSeleccion(std::vector<char>& datos, bool ascendente);
+template void ordenarSeleccion(std::vector<int>& datos, bool ascendente);
