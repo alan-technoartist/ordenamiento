@@ -24,7 +24,8 @@ int main() {
 
 	//ordenarDatos(datosPrueba, AlgoritmoOrdenamiento::BURBUJA, false);
     //ordenarDatos(datosPrueba, AlgoritmoOrdenamiento::SELECCION, false);
-    ordenarDatos(datosPrueba, AlgoritmoOrdenamiento::INSERCION, false);
+    //ordenarDatos(datosPrueba, AlgoritmoOrdenamiento::INSERCION, false);
+    ordenarDatos(datosPrueba, AlgoritmoOrdenamiento::QUICKSORT, false);
 
 	std::cout << "=====================================" << std::endl;
 

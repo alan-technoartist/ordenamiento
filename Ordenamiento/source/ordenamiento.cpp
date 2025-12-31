@@ -11,6 +11,10 @@ template <Ordenable T>
 void ordenarInsercion(std::vector<T>& datos, bool ascendente);
 
 template <Ordenable T>
+void ordenarQuicksort(std::vector<T>& datos, int limIzq, int limDer, bool ascendente);
+
+
+template <Ordenable T>
 void ordenarDatos(std::vector<T>& datos, AlgoritmoOrdenamiento algoritmo,
 											bool ascendente) {
 	switch (algoritmo) {
@@ -23,7 +27,9 @@ void ordenarDatos(std::vector<T>& datos, AlgoritmoOrdenamiento algoritmo,
 	case AlgoritmoOrdenamiento::INSERCION:
 		ordenarInsercion(datos, ascendente);
 		break;
-	default:
+	case AlgoritmoOrdenamiento::QUICKSORT:
+		ordenarQuicksort(datos, 0, datos.size()-1, ascendente);
+	break;	default:
 		std::cerr << "Algoritmo no valido" << std::endl;
 	}
 }

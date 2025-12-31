@@ -129,6 +129,7 @@
     <ClCompile Include="source\burbuja.cpp" />
     <ClCompile Include="source\insercion.cpp" />
     <ClCompile Include="source\ordenamiento.cpp" />
+    <ClCompile Include="source\quicksort.cpp" />
     <ClCompile Include="source\seleccion.cpp" />
   </ItemGroup>
   <ItemGroup>
