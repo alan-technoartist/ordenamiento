@@ -1,4 +1,4 @@
-#include <vector>
+﻿#include <vector>
 #include <concepts>
 
 enum class MetodoOrdenamiento {
@@ -15,9 +15,9 @@ concept Numerico = std::integral<T> || std::floating_point<T>;
 // Equivale a: std::totally_ordered<T>
 template <typename T>
 concept Ordenable = requires (T a, T b) {
-	{ a < b  } -> std::convertible_to<bool>;
+	{ a < b } -> std::convertible_to<bool>;
 	{ a <= b } -> std::convertible_to<bool>;
-	{ a > b  } -> std::convertible_to<bool>;
+	{ a > b } -> std::convertible_to<bool>;
 	{ a >= b } -> std::convertible_to<bool>;
 	{ a == b } -> std::convertible_to<bool>;
 	{ a != b } -> std::convertible_to<bool>;
